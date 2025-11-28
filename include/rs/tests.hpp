@@ -36,7 +36,7 @@ concept Lt = requires(T lhs, U rhs) {
   { lhs < rhs } -> std::convertible_to<bool>;
 };
 
-std::string getModName(std::string_view file) {
+inline std::string getModName(std::string_view file) {
   return std::filesystem::relative(file).replace_extension().string();
 }
 
